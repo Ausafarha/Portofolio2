@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Review this part and modify it to your liking -->
+    <meta name="description" content="Sample text for portfolio template meta tag">
+    <meta name="keywords" content="Sample text for portfolio template meta tag">
+    <meta name="author" content="Sample text for portfolio template meta tag">
+    <title>Project1</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style-project.css">
+    <!-- font for the quote -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+    <!-- font for the body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+    <!-- font for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- navigation bar -->
+    <nav class="sticky">
+        <label for="drop" class="toggle" id="main-toggle">
+            <span class="nav-icon"></span>
+        </label>
+        <input type="checkbox" id="drop">
+        <ul class="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-me.html">About me</a></li>
+            <li><a href="skill-set.html">Skill-set</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="index.html#contact-me">Contact me</a></li>
+        </ul>
+    </nav>
+
+    <!-- project name -->
+    <section class="w-900 padding center">
+        <h2 class="medium-spacing-halfsize">FIMA</h2>
+        <p class="center italic">Forensic Image & Metadata Analyzer</p>
+    </section>
+
+    <!-- about this project -->
+    <section class="w-900 padding center">
+        <h3 class="main-title">Deskripsi</h3>
+        <section>
+            <p class="justify"> Sebuah aplikasi berbasis web untuk mengekstraksi dan menganalisis metadata (EXIF data) dari sebuah foto. Aplikasi ini membantu investigator forensik menentukan kapan, di mana (GPS), dan dengan perangkat apa sebuah foto diambil, serta mendeteksi apakah foto tersebut telah melalui proses manipulasi/editing.<span class="bold"></span>. </p>
+            <p class="justify"> <span class="bold"></span> </p>
+        </section>
+    </section>
+
+    <section class="w-900 padding">
+        <h3 class="main-title center">Tujuan</h3>
+        <p class="justify">Integritas Data: Memastikan keaslian sebuah file citra digital (foto) melalui analisis metadata yang mendalam.Pelacakan Jejak: Membantu proses investigasi dalam menentukan lokasi dan waktu kejadian berdasarkan data koordinat (GPS) yang tertanam dalam file.Audit Manipulasi: Menemukan jejak modifikasi atau manipulasi pada foto yang sering kali digunakan dalam kasus penyebaran informasi palsu (hoax) atau bukti digital di persidangan.</p>
+        <p></p>
+        <p class="center">Explore my code on <span class="italic colorful-letter"><a class="link" href="https://github.com/" target="_blank">GitHub </a></span>!</p>
+    </section>
+    <section class="wrapper">
+        <section class="column card">
+            <p class="bold center">Fitur Utama</p>
+            <ul class="no-bullet-list no-padding-list-item">
+                <!-- if you take the span-s out, the fonts won't be that colorful -->
+                <li><span class="colorful-letter">GPS Mapping</span></li>
+                <li><span class="colorful-letter">Manipulation Detection</span></li>
+                <li><span class="colorful-letter">Metadata Stripper</span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+            </ul>
+        </section>
+        <section class="column card">
+            <p class="bold center">Teknologi</p>
+            <ul class="no-bullet-list no-padding-list-item">
+                <li><span class="colorful-letter">PHP</span></li>
+                <li><span class="colorful-letter">JavaScript</span></li>
+                <li><span class="colorful-letter">MySQL</span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+                <li><span class="colorful-letter"></span></li>
+            </ul>
+        </section>
+    </section>
+
+    <!-- what did i learn -->
+    <section class="w-900 padding center baby-pink-light">
+            <h3 class="main-title">Deskripsi Fitur</h3>
+            <ul class="justify padding-list-10">
+                <li class="no-padding-list-item"><span class="bold"></span> Fitur Utama</li>
+                <li class="no-padding-list-item">GPS Mapping: Menampilkan lokasi pengambilan foto secara otomatis di peta jika data koordinat tersedia.</li>
+                <li class="no-padding-list-item">Manipulation Detection: Mengobservasi pixel inconsistency untuk melihat tanda-tanda editing.</li>
+                <li class="no-padding-list-item">Metadata Stripper: Fitur untuk membersihkan metadata demi menjaga privasi pengguna.</li>
+            </ul>
+    </section>
+
+    <p class="wrapper justify-content"><a href="portfolio.html" class="link-no-scale colorful-letter">Back to portfolio</a></p>
+
+    <!-- footer -->
+    <footer>@portopro.official 2025</footer>
+</body>
+
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Review this part and modify it to your liking -->
+    <meta name="description" content="Sample text for portfolio template meta tag">
+    <meta name="keywords" content="Sample text for portfolio template meta tag">
+    <meta name="author" content="Sample text for portfolio template meta tag">
+    <title>Project2</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="style-project.css">
+    <!-- font for the quote -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap" rel="stylesheet">
+    <!-- font for the body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&display=swap" rel="stylesheet">
+    <!-- font for headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- navigation bar -->
+    <nav class="sticky">
+        <label for="drop" class="toggle" id="main-toggle">
+            <span class="nav-icon"></span>
+        </label>
+        <input type="checkbox" id="drop">
+        <ul class="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-me.html">About me</a></li>
+            <li><a href="skill-set.html">Skill-set</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="index.html#contact-me">Contact me</a></li>
+        </ul>
+    </nav>
+
+    <!-- project name -->
+    <section class="w-900 padding center">
+        <h2 class="medium-spacing-halfsize">LogWatch</h2>
+        <p class="center italic">Web Server Intrusion Forensics Tool</p>
+    </section>
+
+    <!-- about this project -->
+    <section class="w-900 padding center">
+        <h3 class="main-title">Deskripsi</h3>
+        <section>
+            <p class="justify"> Alat analisis forensik ringan yang dirancang khusus untuk memantau log akses web server. Aplikasi ini berfungsi untuk mendeteksi jejak serangan seperti SQL Injection atau Brute Force dengan cara mengobservasi pola perilaku pengunjung yang mencurigakan secara real-time.<span class="bold"></span></p>
+            <p class="justify"> <span class="bold"></span> </p>
+        </section>
+    </section>
+
+    <section class="w-900 padding">
+        <h3 class="main-title center">Tujuan</h3>
+        <p class="justify">Deteksi Intrusi: Mengawasi lalu lintas web server secara real-time untuk mendeteksi pola serangan seperti SQL Injection atau Brute Force.</p>
+        <p>Rekonstruksi Kejadian: Menyediakan kronologi yang akurat tentang bagaimana seorang penyusup mencoba masuk ke dalam sistem (Timeline Analysis), Automasi Pertahanan: Mempercepat pengambilan keputusan keamanan dengan memberikan peringatan otomatis ketika ditemukan aktivitas yang anomali berdasarkan hasil observasi log.</p>
+        <p class="center">Explore my code on <span class="italic colorful-letter"><a class="link" href="https://github.com/" target="_blank">GitHub </a></span>!</p>
+    </section>
+    <section class="wrapper">
+        <section class="column card">
+            <p class="bold center">Fitur Utama</p>
+            <ul class="no-bullet-list no-padding-list-item">
+                <!-- if you take the span-s out, the fonts won't be that colorful -->
+                <li><span class="colorful-letter">Anomaly Pattern Recognition</span></li>
+                <li><span class="colorful-letter">Attack Origin Tracker</span></li>
+                <li><span class="colorful-letter">Automated Forensics Report</span></li>
+            </ul>
+        </section>
+        <section class="column card">
+            <p class="bold center">Teknologi</p>
+            <ul class="no-bullet-list no-padding-list-item">
+                <li><span class="colorful-letter">PHP</span></li>
+                <li><span class="colorful-letter">MySQL</span></li>
+                <li><span class="colorful-letter">CSS/JS</span></li>
+            </ul>
+        </section>
+    </section>
+
+    <!-- what did i learn -->
+    <section class="w-900 padding center baby-pink-light">
+        <h3 class="main-title">Deskripsi Fitur</h3>
+        <ul class="justify padding-list-10">
+            <li class="no-padding-list-item"><span class="bold">Fitur Utama</span> </li>
+            <li class="no-padding-list-item">Anomaly Pattern Recognition: Menggunakan logika observasi untuk menandai IP yang melakukan aktivitas tidak wajar (misal: mengakses ratusan halaman dalam 1 detik).</li>
+            <li class="no-padding-list-item">Attack Origin Tracker: Melacak asal negara penyerang menggunakan database IP.</li>
+            <li class="no-padding-list-item">Automated Forensics Report: Menghasilkan dokumen PDF berisi kronologi serangan yang bisa digunakan sebagai bukti digital.</li> 
+        </ul>
+</section>
+
+    <p class="wrapper justify-content"><a href="portfolio.html" class="link-no-scale colorful-letter">Back to portfolio</a></p>
+
+    <!-- footer -->
+    <footer>@portopro.official 2025</footer>
+</body>
+
+</html>
